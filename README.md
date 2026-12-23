@@ -83,7 +83,7 @@ This time the failed link is between **SW-B and SW-C**. SW-A has no link-down me
                       ⬆️ THIS link is taken down
 ```
 
-> 📸 `![Topology](images/01-indirect-link-down-topology.png)`
+![Topology](images/01-indirect-link-down-topology.png)
 
 > 💬 **Annotation in the lab:** *"The indirect link is down, the updates are not exchanged with each other, and for this time the network is down. After 20 seconds the network is up."*
 
@@ -115,7 +115,7 @@ Vlan    Mac Address       Type        Ports
 
 > 💬 **Annotation in the lab:** *"All exchange just in this port."*
 
-> 📸 `![Stage 1](images/02-baseline-mac-table.png)`
+![Stage 1](images/02-baseline-mac-table.png)
 
 ---
 
@@ -143,7 +143,7 @@ Fa0/2            Altn BLK 19        128.2    P2p      <-- 🔴 alternate (blocke
 
 > 💬 **Annotation in the lab:** *"This link is root."* then *"Now I take down the SW-B and SW-C link."*
 
-> 📸 `![Stage 2](images/03-baseline-spanning-tree.png)`
+![Stage 2](images/03-baseline-spanning-tree.png)
 
 ---
 
@@ -172,7 +172,7 @@ Fa0/2            Altn BLK 19        128.2    P2p      <-- ⚠️ unchanged
 
 > 💬 **Annotation in the lab:** *"For 20 sec no update with this link. After 20 sec this link goes down."*
 
-> 📸 `![Stage 3](images/04-indirect-failure-no-change.png)`
+![Stage 3](images/04-indirect-failure-no-change.png)
 
 ---
 
@@ -205,7 +205,7 @@ Fa0/2            Desg FWD 19        128.2    P2p      <-- 🟢 now DESIGNATED + 
 
 > ℹ️ This conclusion is drawn from SW-A's output. Run `show spanning-tree` on SW-B to confirm that **its** Fa0/2 became its root port.
 
-> 📸 `![Stage 4](images/05-reconverged.png)`
+![Stage 4](images/05-reconverged.png)
 
 ---
 
@@ -227,7 +227,7 @@ Fa0/2            Altn BLK 19        128.2    P2p      <-- 🔴 back to blocking 
 
 > 💬 **Annotation in the lab:** *"I just brought this link up, this link suddenly is down."* then *"Now for new updates this link will wait for 30 sec."*
 
-> 📸 `![Stage 5](images/06-link-restored-waiting.png)`
+![Stage 5](images/06-link-restored-waiting.png)
 
 ---
 
@@ -246,7 +246,7 @@ Fa0/2            Altn BLK 19        128.2    P2p
 
 > 💬 **Annotation in the lab:** *"Now you can see this port is up after 30 sec."*
 
-> 📸 `![Stage 6](images/07-fully-recovered.png)`
+![Stage 6](images/07-fully-recovered.png)
 
 ---
 
